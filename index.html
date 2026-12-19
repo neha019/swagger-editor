@@ -1,0 +1,60 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Swagger YAML Viewer</title>
+
+  <link rel="stylesheet"
+    href="/swagger-ui/swagger-ui.css" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <header class="header">
+    <div class="logo">
+      <span class="logo-icon">S</span>
+      <span>Swagger YAML Viewer</span>
+    </div>
+    <span class="header-label">OpenAPI Documentation</span>
+  </header>
+
+  <main class="container">
+
+    <section class="hero">
+      <h1>API Documentation Generator</h1>
+
+      <p>
+        Enter your OpenAPI YAML or JSON URL to generate
+        interactive Swagger documentation instantly.
+      </p>
+
+      <div class="url-container">
+        <input
+          type="url"
+          id="yamlUrl"
+          placeholder="https://example.com/openapi.yaml"
+        />
+
+        <button id="generateBtn" onclick="generateSwagger()">
+          Generate Swagger
+        </button>
+      </div>
+
+      <div id="status" class="status"></div>
+    </section>
+
+    <section id="swaggerSection" class="swagger-section">
+      <div id="swagger-ui"></div>
+    </section>
+
+  </main>
+  <script src="/swagger-ui/swagger-ui-bundle.js"></script>
+  <script src="app.js"></script>
+
+</body>
+</html>
