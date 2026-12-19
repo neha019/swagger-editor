@@ -1,0 +1,19 @@
+{
+  "name": "swagger-yaml-viewer",
+  "version": "1.0.0",
+  "description": "Convert OpenAPI YAML URLs into interactive Swagger documentation",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "dependencies": {
+    "express": "^5.3.0",
+    "ipaddr.js": "^2.5.0",
+    "js-yaml": "^4.3.3",
+    "swagger-ui-dist": "^5.36.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}
